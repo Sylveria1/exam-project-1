@@ -10,3 +10,7 @@
 - Received guidance on repository setup, GitHub Pages and Figma organisation/sharing.
 - Received a basic HTML placeholder and Markdown for project links and documentation.
 - No core API-fetching, cart-state or dynamic product-rendering logic was generated.
+
+## 28 November 2026
+
+- Used ChatGPT to figure out some things and options in figma. Like where was this and that option
