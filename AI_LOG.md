@@ -13,4 +13,13 @@
 
 ## 28 November 2026
 
-- Used ChatGPT to figure out some things and options in figma. Like where was this and that option
+- Used ChatGPT to figure out some things and options in figma. Like where was this and that option.
+- Used ChatGPT for feedback on the desktop and mobile Figma designs, including typography, spacing, colours, buttons and forms.
+- Received help with Figma alignment, constraints and linking the prototype journeys.
+
+## 2–6 December 2026
+
+- Received HTML and CSS assistance for layouts and responsive styling.
+- Received explanations, debugging help and code snippets for API requests, product rendering, the carousel, authentication, cart interactions and checkout.
+- Worked through issues involving image proportions, prices and login credentials.
+- Received suggestions for manual testing of the shopping journey, mobile layouts, validation and error handling.
