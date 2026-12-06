@@ -61,7 +61,7 @@ Manual checks included:
 - Registration input validation.
 - Cart quantity changes, removal, clearing and totals.
 - Required checkout fields and clearing the cart after purchase.
-- Product-loading errors using the browser's offline setting.
+- Product-loading error feedback by blocking the API request in DevTools, followed by successful loading after unblocking it.
 
 ## Credits
 
