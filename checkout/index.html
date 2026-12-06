@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Discover everyday favourites at Cove." />
+    <title>Cove | Checkout</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="../index.html" aria-label="Cove home">Cove</a>
+
+        <nav aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="../index.html">Shop</a></li>
+            <li><a href="../account/login.html">Log in</a></li>
+            <li><a href="../cart/index.html">Cart</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="checkout-page" aria-labelledby="checkout-heading">
+        <h1 id="checkout-heading">Checkout</h1>
+
+        <p id="checkout-status" role="status"></p>
+
+        <form id="checkout-form" class="checkout-form">
+          <fieldset class="delivery-fields">
+            <legend>Delivery details</legend>
+
+            <div class="form-field">
+              <label for="full-name">Full name</label>
+              <input
+                id="full-name"
+                name="fullName"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="street">Street address</label>
+              <input
+                id="street"
+                name="street"
+                type="text"
+                autocomplete="street-address"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="postal-code">Postal code</label>
+              <input
+                id="postal-code"
+                name="postalCode"
+                type="text"
+                autocomplete="postal-code"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="city">City</label>
+              <input
+                id="city"
+                name="city"
+                type="text"
+                autocomplete="address-level2"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="country">Country</label>
+              <input
+                id="country"
+                name="country"
+                type="text"
+                autocomplete="country-name"
+                required
+              />
+            </div>
+          </fieldset>
+
+          <div class="checkout-payment">
+            <fieldset class="payment-options">
+              <legend>Payment method</legend>
+
+              <label class="payment-option">
+                <input
+                  type="radio"
+                  name="payment"
+                  value="card"
+                  required
+                  checked
+                />
+                <span>Card</span>
+              </label>
+
+              <label class="payment-option">
+                <input type="radio" name="payment" value="paypal" />
+                <span>PayPal</span>
+              </label>
+
+              <label class="payment-option">
+                <input type="radio" name="payment" value="vipps" />
+                <span>Vipps</span>
+              </label>
+            </fieldset>
+
+            <div class="checkout-summary">
+              <p>Total: <strong id="checkout-total"></strong></p>
+
+              <button class="button button-primary" type="submit">
+                Complete purchase
+              </button>
+
+              <p class="checkout-note"></p>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="footer-logo" href="../index.html">Cove</a>
+          <p>Everyday favourites</p>
+          <p class="copyright">© 2026 Cove</p>
+        </div>
+
+        <nav class="footer-explore" aria-label="Footer navigation">
+          <h2 class="footer-heading">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="../index.html">Shop</a></li>
+            <li><a href="../cart/index.html">Your cart</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h2 class="footer-heading">Contact</h2>
+          <a href="mailto:hello@cove.example">Hello@cove.example</a>
+          <p>Oslo, Norway</p>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="../js/auth.js"></script>
+    <script type="module" src="../js/checkout.js"></script>
+  </body>
+</html>

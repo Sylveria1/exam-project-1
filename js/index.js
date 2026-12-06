@@ -104,12 +104,19 @@ function renderFeaturedProduct() {
   image.classList.add("featured-image");
   image.src = product.image.url;
   image.alt = product.image.alt;
-  featuredContainer.appendChild(image);
+  const imageLink = document.createElement("a");
+  imageLink.classList.add("featured-image-link");
+  imageLink.href = `product/index.html?id=${product.id}`;
+  imageLink.appendChild(image);
+  featuredContainer.appendChild(imageLink);
   const details = document.createElement("div");
   details.classList.add("featured-details");
 
   const title = document.createElement("h2");
-  title.textContent = product.title;
+  const titleLink = document.createElement("a");
+  titleLink.href = `product/index.html?id=${product.id}`;
+  titleLink.textContent = product.title;
+  title.appendChild(titleLink);
 
   const description = document.createElement("p");
   description.classList.add("featured-description");

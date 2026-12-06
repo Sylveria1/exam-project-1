@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Discover everyday favourites at Cove." />
+    <title>Cove | Cart</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="../index.html" aria-label="Cove home">Cove</a>
+
+        <nav aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="../index.html">Shop</a></li>
+            <li><a href="../account/login.html">Log in</a></li>
+            <li><a href="../cart/index.html" aria-current="page">Cart</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="cart-page" aria-labelledby="cart-heading">
+        <h1 id="cart-heading">Your cart</h1>
+
+        <p id="cart-status" role="status"></p>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-summary" id="cart-summary">
+          <div class="cart-summary-row">
+            <button class="text-button" id="clear-cart" type="button">
+              Clear cart
+            </button>
+
+            <p>Total: <strong id="cart-total"></strong></p>
+          </div>
+
+          <a class="button button-primary" href="../checkout/index.html">
+            Proceed to checkout
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="footer-logo" href="../index.html">Cove</a>
+          <p>Everyday favourites</p>
+          <p class="copyright">© 2026 Cove</p>
+        </div>
+
+        <nav class="footer-explore" aria-label="Footer navigation">
+          <h2 class="footer-heading">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="../index.html">Shop</a></li>
+            <li><a href="../cart/index.html">Your cart</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h2 class="footer-heading">Contact</h2>
+          <a href="mailto:hello@cove.example">Hello@cove.example</a>
+          <p>Oslo, Norway</p>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="../js/auth.js"></script>
+    <script type="module" src="../js/cart-page.js"></script>
+  </body>
+</html>
